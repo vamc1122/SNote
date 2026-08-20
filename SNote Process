@@ -1,0 +1,12 @@
+Open tcode : Snote
+download snote  : 
+  Download Snote from sap portal using S user ID : https://me.sap.com/knowledge/search/%7B%22tab%22%3A%22All%22%7D
+read all "cautions" before Implementation.
+
+Also check in sap.portal having any pdf arrtached file for pre-manual activities.
+
+To see can implement or obsolute or cannot be implemented :
+icon->sap note browser--> give note number->execute->will see status
+check any pre snotes to implementation.
+
+based on status you can gohead
